@@ -29,6 +29,7 @@ make install
 mkdir -p ~/src/releases/x86_64/pvpcoin/pvpcoin-0.12.3.3/bin
 cd ~/src/PvPCoin/sourcecode/depends/x86_64-pc-linux-gnu/bin
 strip playervsplayercoin*
+
 cp -p playervsplayercoin* ~/src/releases/x86_64/pvpcoin/pvpcoin-0.12.3.3/bin/
 cd ~/src/releases/x86_64/pvpcoin/
 tar zcvf pvpcoin-0.12.3.3-x86_64-linux-gnu.tar.gz pvpcoin-0.12.3.3/
