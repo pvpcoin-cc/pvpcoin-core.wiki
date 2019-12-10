@@ -3,8 +3,7 @@ Completed on Ubuntu 18.04 and 16.04.
 ### Build dependencies
 ```
 sudo apt-get update
-sudo apt-get install git curl
-sudo apt-get install build-essential libtool autotools-dev automake pkg-config
+sudo apt-get install build-essential libtool autotools-dev automake pkg-config curl
 
 mkdir -p ~/src && cd ~/src
 git clone https://github.com/pvpcoin-cc/pvpcoin-core && cd pvpcoin-core/depends
